@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Hana AI</string>
+    <string name="auth_badge">Personal AI Companion</string>
+    <string name="auth_title">Meet Hana</string>
+    <string name="auth_subtitle">Warm, expressive, bilingual conversations in Indonesian &amp; English — with persistent memory, voice, vision, and image creation.</string>
+    <string name="sign_in_with_google">Continue with Google</string>
+    <string name="auth_sync_note">Your conversations and memories stay synced securely to your account.</string>
+    <string name="voice_mode_title">Voice Mode</string>
+    <string name="image_studio_title">Image Studio</string>
+    <string name="image_studio_subtitle">Describe a scene, mood, or illustration and Hana will create it for you in chat.</string>
+    <string name="image_prompt_label">Image prompt</string>
+    <string name="image_prompt_hint">e.g. Cozy rain-kissed Jakarta cafe at midnight, warm amber glow</string>
+    <string name="generate_image_cta">Create Image</string>
+    <string name="settings_title">Settings &amp; Memory</string>
+</resources>

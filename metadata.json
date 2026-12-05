@@ -1,0 +1,6 @@
+{
+  "name": "Hana AI",
+  "description": "HANA AI is a bilingual (Indonesian & English) Android AI companion with streaming Gemini chat, persistent cloud memory, natural voice conversation, AI image generation, and interactive video call mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
